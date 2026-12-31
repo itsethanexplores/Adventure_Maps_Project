@@ -1,0 +1,8 @@
+# Python packages for Adventure Map Project (Python 3.10 or newer)
+# Install with: python -m pip install -r requirements.txt
+numpy>=1.24            # grids and math
+scipy>=1.10            # smoothing and elevation sampling
+pillow>=10             # reads elevation tiles, draws the route
+trimesh>=4             # builds and saves STL files
+manifold3d>=3,<5       # cuts and joins solid shapes
+matplotlib>=3.8        # preview pictures and lettering

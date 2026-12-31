@@ -1,0 +1,6 @@
+# your own tracks and generated files stay out of git
+/*.gpx
+models/
+.tile_cache/
+.venv/
+__pycache__/
